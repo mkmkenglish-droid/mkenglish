@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MKC 초등 | MK책임영어</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Noto Sans KR', sans-serif;
+    line-height:1.8;
+    color:#333;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+header{
+    background:#0f172a;
+    color:white;
+    padding:15px 0;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+.logo span{
+    color:#fbbf24;
+}
+
+nav{
+    margin-top:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-right:20px;
+}
+
+.hero{
+    background:linear-gradient(135deg,#1e293b,#334155);
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h1{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:800px;
+    margin:auto;
+    font-size:18px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 30px;
+    margin:20px 10px 0;
+    border-radius:5px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.btn-main{
+    background:#f59e0b;
+    color:white;
+}
+
+.btn-sub{
+    background:white;
+    color:#0f172a;
+}
+
+section{
+    padding:70px 0;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title h2{
+    font-size:36px;
+    color:#0f172a;
+}
+
+.path-grid,
+.promise-grid,
+.level-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#fff;
+    border:1px solid #ddd;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 2px 10px rgba(0,0,0,.05);
+}
+
+.card h3{
+    color:#0f172a;
+    margin-bottom:10px;
+}
+
+.number{
+    color:#f59e0b;
+    font-size:40px;
+    font-weight:bold;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table th{
+    background:#1e293b;
+    color:white;
+}
+
+table th,
+table td{
+    border:1px solid #ddd;
+    padding:15px;
+    text-align:center;
+}
+
+.level-card{
+    padding:30px;
+    border-radius:15px;
+    color:white;
+}
+
+.beige{
+    background:#c7a27c;
+}
+
+.blue{
+    background:#5b7db5;
+}
+
+.navy{
+    background:#1e3a5f;
+}
+
+.level-card h3{
+    color:white;
+    margin-bottom:15px;
+}
+
+.routine{
+    background:#f8fafc;
+}
+
+.routine ol{
+    max-width:900px;
+    margin:auto;
+}
+
+.routine li{
+    background:white;
+    margin-bottom:15px;
+    padding:20px;
+    border-radius:10px;
+    list-style:none;
+    border-left:5px solid #f59e0b;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:32px;
+}
+
+.section-title h2{
+    font-size:28px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<div class="logo">MK<span>책임영어</span></div>
+
+<nav>
+<a href="#">MKC 초등</a>
+<a href="#">상담문의</a>
+</nav>
+</div>
+</header>
+
+<section class="hero">
+<div class="container">
+<h1>MKC 초등 영어 프로그램</h1>
+
+<p>
+어휘 · 읽기 · 문법 · 쓰기의 균형 있는 단계별 학습
+</p>
+
+<p>
+단어를 외우는 데 그치지 않고,
+읽고 · 생각하고 · 쓰는 경험을 연결합니다.
+레벨이 올라갈수록 문장 쓰기에서 문단 쓰기, 에세이 쓰기로 확장합니다.
+</p>
+
+<a href="#" class="btn btn-main">상담 문의하기</a>
+<a href="#" class="btn btn-sub">레벨별 커리큘럼 보기</a>
+
+</div>
+</section>
+
+<section>
+<div class="container">
+
+<div class="section-title">
+<h2>MKC Learning Path</h2>
+<p>읽고 · 생각하고 · 쓰는 경험이 단계마다 연결됩니다.</p>
+</div>
+
+<div class="path-grid">
+
+<div class="card">
+<div class="number">01</div>
+<h3>문장 쓰기</h3>
+</div>
+
+<div class="card">
+<div class="number">02</div>
+<h3>문단 쓰기</h3>
+</div>
+
+<div class="card">
+<div class="number">03</div>
+<h3>에세이 쓰기</h3>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section style="background:#f8fafc">
+<div class="container">
+
+<div class="section-title">
+<h2>MKC Promise</h2>
+</div>
+
+<div class="promise-grid">
+
+<div class="card">
+<div class="number">01</div>
+<h3>균형 있는 4개 영역</h3>
+<p>어휘부터 문법 · 독해 · 쓰기까지 어느 하나 치우치지 않게</p>
+</div>
+
+<div class="card">
+<div class="number">02</div>
+<h3>단계별 확장</h3>
+<p>문장 → 문단 → 에세이로 차근차근</p>
+</div>
+
+<div class="card">
+<div class="number">03</div>
+<h3>반복이 실력이 되는 구조</h3>
+<p>테스트 · 첨삭 · 오답으로 매일 다지기</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section>
+<div class="container">
+
+<div class="section-title">
+<h2>MKC 단계별 커리큘럼</h2>
+</div>
+
+<table>
+
+<tr>
+<th>영역</th>
+<th>MKC 4</th>
+<th>MKC 5</th>
+<th>MKC 6</th>
+</tr>
+
+<tr>
+<td>어휘</td>
+<td>Word Master 중등 기초</td>
+<td>Word Master 중등 실력</td>
+<td>Word Master 중등 고난도</td>
+</tr>
+
+<tr>
+<td>읽기</td>
+<td>Wonders / E-Library</td>
+<td>TED Keynote / E-Library</td>
+<td>21st Century Reading / TED Perspectives / E-Library</td>
+</tr>
+
+<tr>
+<td>문법</td>
+<td>초등 천일문 영문법</td>
+<td>중등 천일문 영문법 1</td>
+<td>중등 천일문 영문법 2</td>
+</tr>
+
+<tr>
+<td>듣기·말하기</td>
+<td>Listening Practice</td>
+<td>Listening Practice</td>
+<td>Target Listening</td>
+</tr>
+
+<tr>
+<td>쓰기</td>
+<td>Newspaper / Book Report</td>
+<td>Paragraph Writing</td>
+<td>Essay Writing</td>
+</tr>
+
+</table>
+
+<p style="margin-top:15px; text-align:center;">
+※ 교재는 레벨에 따라 조정될 수 있습니다.
+</p>
+
+</div>
+</section>
+
+<section style="background:#f8fafc">
+<div class="container">
+
+<div class="section-title">
+<h2>레벨별 학습 방향</h2>
+</div>
+
+<div class="level-grid">
+
+<div class="level-card beige">
+<h3>MKC 4 | 기초 다지기</h3>
+<p>어휘 : 매회 누적 30개 이상</p>
+<p>읽기 : 원서 독해 및 다독</p>
+<p>문법 : 개념·문제풀이·오답노트</p>
+<p>듣기 : 받아쓰기·문답·낭독</p>
+<p>쓰기 : Sentence Writing</p>
+</div>
+
+<div class="level-card blue">
+<h3>MKC 5 | 읽기와 쓰기 확장</h3>
+<p>어휘 : 매회 누적 30~50개</p>
+<p>읽기 : 창의적·비판적 읽기</p>
+<p>문법 : 개념·문제풀이·오답노트</p>
+<p>듣기 : 받아쓰기·문답·낭독</p>
+<p>쓰기 : Paragraph Writing</p>
+</div>
+
+<div class="level-card navy">
+<h3>MKC 6 | 분석과 표현</h3>
+<p>어휘 : 매회 누적 50개 이상</p>
+<p>읽기 : STEAM·IB 연계 읽기</p>
+<p>문법 : 개념·문제풀이·오답노트</p>
+<p>듣기 : 받아쓰기·문답·낭독</p>
+<p>쓰기 : Essay Writing</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section class="routine">
+<div class="container">
+
+<div class="section-title">
+<h2>Daily Routine</h2>
+<p>반복 학습에서 실력으로</p>
+</div>
+
+<h3 style="text-align:center; margin-bottom:30px;">
+테스트 · 첨삭 · 오답으로 매일 다지기
+</h3>
+
+<ol>
+
+<li>
+① 어휘<br>
+Written Test + Oral Test 통과 후 귀가
+</li>
+
+<li>
+② 읽기<br>
+원서 읽기, 예습과 발표
+</li>
+
+<li>
+③ 문법<br>
+개념 정리와 오답노트, 영작 적용
+</li>
+
+<li>
+④ 듣기 <br>
+받아쓰기, 그림 묘사, 문답, 낭독
+</li>
+
+<li>
+⑤ 쓰기<br>
+문장 → 문단 → 에세이, 온라인·오프라인 첨삭
+</li>
+
+</ol>
+
+</div>
+</section>
+
+<footer>
+
+<h3>MKC · MK책임영어</h3>
+
+<p>
+MKC는 초등 영어의 기초부터 영어로 생각을 표현하는 힘까지 단계적으로 키웁니다.
+</p>
+
+<p style="margin-top:10px;">
+우면동 중고등 대비 영어학원
+</p>
+
+<p style="margin-top:20px;font-size:13px;">
+※ 교재 및 세부 학습 내용은 학생의 레벨과 학습 상황에 따라 조정될 수 있습니다.
+</p>
+
+</footer>
+
+</body>
+</html> 
