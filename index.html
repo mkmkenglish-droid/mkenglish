@@ -12,6 +12,10 @@
     box-sizing:border-box;
 }
 
+html{
+    scroll-behavior:smooth;
+}
+
 body{
     font-family:'Noto Sans KR', sans-serif;
     line-height:1.8;
@@ -28,6 +32,18 @@ header{
     background:#0f172a;
     color:white;
     padding:15px 0;
+    position:sticky;
+    top:0;
+    z-index:100;
+    box-shadow:0 2px 12px rgba(15,23,42,.25);
+}
+
+.header-inner{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:12px;
 }
 
 .logo{
@@ -35,18 +51,30 @@ header{
     font-weight:bold;
 }
 
+.logo a{
+    color:white;
+    text-decoration:none;
+}
+
 .logo span{
     color:#fbbf24;
 }
 
 nav{
-    margin-top:10px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
 }
 
 nav a{
     color:white;
     text-decoration:none;
-    margin-right:20px;
+    font-weight:500;
+    transition:color .2s;
+}
+
+nav a:hover{
+    color:#fbbf24;
 }
 
 .hero{
@@ -67,13 +95,26 @@ nav a{
     font-size:18px;
 }
 
+.hero-actions{
+    margin-top:25px;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
 .btn{
     display:inline-block;
     padding:12px 30px;
-    margin:20px 10px 0;
     border-radius:5px;
     text-decoration:none;
     font-weight:bold;
+    transition:transform .15s, opacity .15s;
+}
+
+.btn:hover{
+    transform:translateY(-1px);
+    opacity:.92;
 }
 
 .btn-main{
@@ -86,8 +127,14 @@ nav a{
     color:#0f172a;
 }
 
+.btn-dark{
+    background:#0f172a;
+    color:white;
+}
+
 section{
     padding:70px 0;
+    scroll-margin-top:72px;
 }
 
 .section-title{
@@ -100,9 +147,15 @@ section{
     color:#0f172a;
 }
 
+.section-title p{
+    margin-top:10px;
+    color:#475569;
+}
+
 .path-grid,
 .promise-grid,
-.level-grid{
+.level-grid,
+.consult-grid{
     display:grid;
     grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
     gap:25px;
@@ -127,8 +180,13 @@ section{
     font-weight:bold;
 }
 
+.table-wrap{
+    overflow-x:auto;
+}
+
 table{
     width:100%;
+    min-width:600px;
     border-collapse:collapse;
 }
 
@@ -185,6 +243,44 @@ table td{
     border-left:5px solid #f59e0b;
 }
 
+.consult{
+    background:#fff;
+}
+
+.consult-card{
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    border-top:4px solid #f59e0b;
+}
+
+.consult-card__label{
+    font-size:13px;
+    font-weight:bold;
+    color:#f59e0b;
+    margin-bottom:6px;
+}
+
+.consult-card__info{
+    color:#475569;
+    margin-bottom:20px;
+}
+
+.consult-card__info p{
+    margin-bottom:6px;
+}
+
+.consult-card__info a{
+    color:#0f172a;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+.consult-card .btn{
+    text-align:center;
+    width:100%;
+}
+
 footer{
     background:#0f172a;
     color:white;
@@ -202,19 +298,26 @@ footer{
     font-size:28px;
 }
 
+nav{
+    gap:14px;
+    font-size:15px;
+}
+
 }
 </style>
 </head>
 
-<body>
+<body id="top">
 
 <header>
-<div class="container">
-<div class="logo">MK<span>책임영어</span></div>
+<div class="container header-inner">
+<div class="logo"><a href="#top">MK<span>책임영어</span></a></div>
 
 <nav>
-<a href="#">MKC 초등</a>
-<a href="#">상담문의</a>
+<a href="#top">MKC 초등</a>
+<a href="#curriculum">커리큘럼</a>
+<a href="#levels">레벨별 안내</a>
+<a href="#consult">상담문의</a>
 </nav>
 </div>
 </header>
@@ -233,13 +336,15 @@ footer{
 레벨이 올라갈수록 문장 쓰기에서 문단 쓰기, 에세이 쓰기로 확장합니다.
 </p>
 
-<a href="#" class="btn btn-main">상담 문의하기</a>
-<a href="#" class="btn btn-sub">레벨별 커리큘럼 보기</a>
+<div class="hero-actions">
+<a href="#consult" class="btn btn-main">상담 문의하기</a>
+<a href="#curriculum" class="btn btn-sub">레벨별 커리큘럼 보기</a>
+</div>
 
 </div>
 </section>
 
-<section>
+<section id="path">
 <div class="container">
 
 <div class="section-title">
@@ -269,7 +374,7 @@ footer{
 </div>
 </section>
 
-<section style="background:#f8fafc">
+<section id="promise" style="background:#f8fafc">
 <div class="container">
 
 <div class="section-title">
@@ -301,13 +406,15 @@ footer{
 </div>
 </section>
 
-<section>
+<section id="curriculum">
 <div class="container">
 
 <div class="section-title">
 <h2>MKC 단계별 커리큘럼</h2>
+<p>MKC 4 · 5 · 6 단계별 핵심 교재와 영역별 구성</p>
 </div>
 
+<div class="table-wrap">
 <table>
 
 <tr>
@@ -353,6 +460,7 @@ footer{
 </tr>
 
 </table>
+</div>
 
 <p style="margin-top:15px; text-align:center;">
 ※ 교재는 레벨에 따라 조정될 수 있습니다.
@@ -361,7 +469,7 @@ footer{
 </div>
 </section>
 
-<section style="background:#f8fafc">
+<section id="levels" style="background:#f8fafc">
 <div class="container">
 
 <div class="section-title">
@@ -402,7 +510,7 @@ footer{
 </div>
 </section>
 
-<section class="routine">
+<section id="routine" class="routine">
 <div class="container">
 
 <div class="section-title">
@@ -446,6 +554,58 @@ Written Test + Oral Test 통과 후 귀가
 </div>
 </section>
 
+<section id="consult" class="consult">
+<div class="container">
+
+<div class="section-title">
+<h2>상담 문의</h2>
+<p>평일 저녁 8:30, 일요일 5:30 예약 후 반편성 상담 드립니다.</p>
+</div>
+
+<div class="consult-grid">
+
+<div class="card consult-card">
+<div>
+<div class="consult-card__label">전화 · 예약 상담</div>
+<h3>전화 및 반편성 상담</h3>
+<div class="consult-card__info">
+<p>대표전화: <a href="tel:050714190579">050-71419-0579</a></p>
+<p>전화 상담: 평일 15:00 ~ 22:00 (토·공휴일 휴무)</p>
+<p>방문 상담: 평일 저녁 8:30 / 일요일 5:30 (예약제)</p>
+</div>
+</div>
+<a href="tel:050714190579" class="btn btn-main">전화 상담 050-71419-0579</a>
+</div>
+
+<div class="card consult-card">
+<div>
+<div class="consult-card__label">온라인 신청</div>
+<h3>레벨테스트 신청</h3>
+<div class="consult-card__info">
+<p>네이버 플레이스에서 편한 시간에 레벨테스트와 반편성 상담을 신청하실 수 있습니다.</p>
+<p>이메일: <a href="mailto:mk@mkenglish.com">mk@mkenglish.com</a></p>
+</div>
+</div>
+<a href="https://naver.me/GMmirXhO" target="_blank" rel="noopener" class="btn btn-dark">네이버 플레이스 신청</a>
+</div>
+
+<div class="card consult-card">
+<div>
+<div class="consult-card__label">학원 위치</div>
+<h3>오시는 길</h3>
+<div class="consult-card__info">
+<p>서울 서초구 바우뫼로7길 8 세신우면종합상가 2층 (우면동)</p>
+<p>초등 MKC · 중등 내신 · 특목고 대비</p>
+</div>
+</div>
+<a href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%84%9C%EC%B4%88%EA%B5%AC%20%EB%B0%94%EC%9A%B0%EB%AB%BC%EB%A1%9C7%EA%B8%B8%208" target="_blank" rel="noopener" class="btn btn-sub" style="border:1px solid #cbd5e1;">네이버 지도로 열기</a>
+</div>
+
+</div>
+
+</div>
+</section>
+
 <footer>
 
 <h3>MKC · MK책임영어</h3>
@@ -465,4 +625,4 @@ MKC는 초등 영어의 기초부터 영어로 생각을 표현하는 힘까지 
 </footer>
 
 </body>
-</html> 
+</html>
