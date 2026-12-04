@@ -87,6 +87,7 @@ nav a:hover{
 .hero h1{
     font-size:48px;
     margin-bottom:20px;
+    word-break:keep-all;
 }
 
 .hero p{
@@ -145,6 +146,7 @@ section{
 .section-title h2{
     font-size:36px;
     color:#0f172a;
+    word-break:keep-all;
 }
 
 .section-title p{
@@ -288,7 +290,48 @@ footer{
     padding:40px 20px;
 }
 
+footer h3{
+    margin-bottom:12px;
+}
+
+footer p{
+    margin-bottom:6px;
+}
+
+.footer-tagline{
+    margin-bottom:18px;
+}
+
+.footer-note{
+    margin-top:18px;
+    font-size:13px;
+    color:#cbd5e1;
+}
+
+.footer-copy{
+    margin-top:12px;
+    font-size:13px;
+    color:#94a3b8;
+}
+
 @media(max-width:768px){
+
+header{
+    padding:10px 0;
+}
+
+.logo{
+    font-size:22px;
+}
+
+nav{
+    gap:8px 14px;
+    font-size:14px;
+}
+
+.hero{
+    padding:60px 20px;
+}
 
 .hero h1{
     font-size:32px;
@@ -298,9 +341,17 @@ footer{
     font-size:28px;
 }
 
-nav{
-    gap:14px;
-    font-size:15px;
+section{
+    scroll-margin-top:105px;
+}
+
+.hero-tags{
+    gap:8px;
+}
+
+.tag{
+    padding:8px 14px;
+    font-size:13px;
 }
 
 }
@@ -318,6 +369,7 @@ nav{
 <a href="#curriculum">커리큘럼</a>
 <a href="#levels">레벨별 안내</a>
 <a href="#consult">상담문의</a>
+<a href="https://mkmkenglish-droid.github.io/mk/">고등부</a>
 </nav>
 </div>
 </header>
@@ -607,21 +659,27 @@ Written Test + Oral Test 통과 후 귀가
 </section>
 
 <footer>
+<div class="container">
 
-<h3>MKC · MK책임영어</h3>
+<h3>MK책임영어</h3>
 
-<p>
+<p class="footer-tagline">
 MKC는 초등 영어의 기초부터 영어로 생각을 표현하는 힘까지 단계적으로 키웁니다.
 </p>
 
-<p style="margin-top:10px;">
-우면동 중고등 대비 영어학원
-</p>
+<p>서울 서초구 바우뫼로7길 8 세신우면종합상가 2층 (우면동)</p>
+<p>대표전화 050-71419-0579 · 이메일 mk@mkenglish.com</p>
+<p>사업자번호 211-90-72798</p>
 
-<p style="margin-top:20px;font-size:13px;">
+<p class="footer-note">
 ※ 교재 및 세부 학습 내용은 학생의 레벨과 학습 상황에 따라 조정될 수 있습니다.
 </p>
 
+<p class="footer-copy">
+Copyright © MKEnglish.com All rights reserved.
+</p>
+
+</div>
 </footer>
 
 </body>
